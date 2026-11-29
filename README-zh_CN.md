@@ -1,0 +1,31 @@
+# create-antd-skin
+
+`create-antd-skin` 是面向 [`@adminui-dev/antd-layout`](https://www.npmjs.com/package/@adminui-dev/antd-layout) 的项目的皮肤创建CLI。
+
+> 本工具围绕 `@adminui-dev/antd-layout` 工作，项目中需要使用相关组件，同时可当作自定义皮肤案例示范。
+
+## 使用方法
+
+```bash
+cd ./your-app
+npx create-antd-skin@latest parkWavesDark
+```
+
+### 系统皮肤列表
+- `parkWavesLight` 特点 - 明亮主题，整体色彩是紫色、彩带波纹背景；
+- `parkWavesDark` 特点 - 暗色主题，整体色彩是紫色、彩带波纹背景；
+- `parkWavesNone` 特点 - 暗色主题，整体色彩是黑色，仿shadcnui的sidebar布局；
+- `parkWavesSider` 特点 - 暗色主题，整体色彩是紫色、彩带波纹背景，仿shadcnui的sidebar布局；
+- `blueSkyDark` 特点 - 暗色主题，整体色彩是蓝色、天空云层背景；
+- `blueSkyLight` 特点 - 明亮主题，整体色彩是蓝色、天空云层背景；
+
+
+## 相关链接
+
+* [AdminUI 官方网站](https://adminui.dev)
+* [@adminui-dev/antd-layout](https://www.npmjs.com/package/@adminui-dev/antd-layout)
+* [adminui-cli npm](https://www.npmjs.com/package/adminui-cli)
+
+## License
+
+请以本仓库实际发布的 LICENSE 文件为准。

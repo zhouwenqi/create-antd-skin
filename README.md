@@ -1,0 +1,30 @@
+# create-antd-skin
+
+`create-antd-skin` is a CLI tool for creating skins for projects that use [`@adminui-dev/antd-layout`](https://www.npmjs.com/package/@adminui-dev/antd-layout).
+
+> This tool is designed to work with `@adminui-dev/antd-layout`. It requires the use of the corresponding components within your project and also serves as an example of how to implement custom skins.
+
+## Usage
+
+```bash
+cd ./your-app
+npx create-antd-skin@latest parkWavesDark
+```
+
+### Available Skins
+- `parkWavesLight`: Light theme, featuring a purple color palette and a background with flowing, ribbon-like waves.
+- `parkWavesDark`: Dark theme, featuring a purple color palette and a background with flowing, ribbon-like waves.
+- `parkWavesNone`: Dark theme, featuring a black color palette and a sidebar layout inspired by shadcn/ui.
+- `parkWavesSider`: Dark theme, featuring a purple color palette, a background with flowing, ribbon-like waves, and a sidebar layout inspired by shadcn/ui.
+- `blueSkyDark`: Dark theme, featuring a blue color palette and a sky-and-clouds background.
+- `blueSkyLight`: Light theme, featuring a blue color palette and a sky-and-clouds background.
+
+## Related Links
+
+* [AdminUI Official Website](https://adminui.dev)
+* [@adminui-dev/antd-layout](https://www.npmjs.com/package/@adminui-dev/antd-layout)
+* [adminui-cli (npm)](https://www.npmjs.com/package/adminui-cli)
+
+## License
+
+Please refer to the LICENSE file included in this repository.

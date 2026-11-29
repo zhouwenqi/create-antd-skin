@@ -1,0 +1,61 @@
+{
+  "name": "create-antd-skin",
+  "version": "1.2.4",
+  "description": "this is skin-cli for @adminui-dev/antd-layout",
+  "main": "index.js",
+  "author": "zhouwenqi",
+  "bin": {
+    "create-antd-skin": "./bin/index.js"
+  },
+  "keywords": [
+    "create-antd-skin",
+    "antd-layout-skin",
+    "antd-skin"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "bin",
+    "skins"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhouwenqi/create-antd-skin.git"
+  },
+  "homepage": "https://www.adminui.dev",
+  "scripts": {
+    "build": "tsc",
+    "bw": "tsc -w",
+    "dev": "ts-node src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@babel/generator": "^7.29.7",
+    "@babel/parser": "^7.29.7",
+    "@babel/traverse": "^7.29.7",
+    "@babel/types": "^7.29.7",
+    "chalk": "^4.1.2",
+    "commander": "^12.1.0",
+    "degit": "^2.8.4",
+    "execa": "^9.5.1",
+    "fs-extra": "^11.0.0",
+    "inquirer": "^9.2.15",
+    "ora": "^8.1.0"
+  },
+  "devDependencies": {
+    "@types/babel__generator": "^7.27.0",
+    "@types/babel__traverse": "^7.28.0",
+    "@types/degit": "^2.8.6",
+    "@types/fs-extra": "^11.0.4",
+    "@types/inquirer": "^9.0.7",
+    "@types/node": "^20.14.0",
+    "@types/ora": "^3.2.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
