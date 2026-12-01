@@ -10,9 +10,9 @@ program
   .name('create-antd-skin')
   .description("Add a system skin to your project for @adminui-dev/admin-layout")
   .version("1.2.5")
-  .argument("[skin-name]", 'Skin name')
+  .argument("[skin-name]", "Skin name")
+  .option("--list","Get a list of skin names")
   .action(async (skinName?: string) => {
-
     await installSkin(skinName);
     await updateLayouts(process.cwd());
     

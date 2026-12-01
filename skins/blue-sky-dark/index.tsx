@@ -30,7 +30,8 @@ const skin:ThemeSkin = {
     "backgroundColor":"#090a0b",
     "layoutConfig":{
         "theme":"dark",
-        "primaryColor":"#32a7da",        
+        "primaryColor":"#32a7da",   
+        "colorLink":"#1f8fbe",     
         "noneHeader":false,
         "hideBorder":false,
         "asideBlur":true,
