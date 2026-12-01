@@ -8,8 +8,8 @@ const program = new Command();
 
 program
   .name('create-antd-skin')
-  .description("Add a leather theme to an antd-layout project")
-  .version("1.0.0")
+  .description("Add a system skin to your project for @adminui-dev/admin-layout")
+  .version("1.2.5")
   .argument("[skin-name]", 'Skin name')
   .action(async (skinName?: string) => {
 

@@ -1,6 +1,6 @@
 {
   "name": "create-antd-skin",
-  "version": "1.2.4",
+  "version": "1.2.5",
   "description": "this is skin-cli for @adminui-dev/antd-layout",
   "main": "index.js",
   "author": "zhouwenqi",
