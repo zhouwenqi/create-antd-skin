@@ -159,10 +159,7 @@ function toCamelCase(str: string) {
 
 
 function toKebabCase(str: string) {
-  return str
-    .replace(/([A-Z])/g, '-$1')
-    .toLowerCase()
-    .replace(/^-/, ''); // 去掉开头可能多出的横线
+    return str.replace(/([A-Z])/g, '-$1').toLowerCase();
 }
 
 async function installSkin(skinName?: string) {
