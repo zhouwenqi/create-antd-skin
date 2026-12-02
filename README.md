@@ -12,12 +12,13 @@ npx create-antd-skin@latest parkWavesDark
 ```
 
 ### Available Skins
-- `parkWavesLight`: Light theme, featuring a purple color palette and a background with flowing, ribbon-like waves.
-- `parkWavesDark`: Dark theme, featuring a purple color palette and a background with flowing, ribbon-like waves.
-- `parkWavesNone`: Dark theme, featuring a black color palette and a sidebar layout inspired by shadcn/ui.
-- `parkWavesSider`: Dark theme, featuring a purple color palette, a background with flowing, ribbon-like waves, and a sidebar layout inspired by shadcn/ui.
-- `blueSkyDark`: Dark theme, featuring a blue color palette and a sky-and-clouds background.
-- `blueSkyLight`: Light theme, featuring a blue color palette and a sky-and-clouds background.
+- `parkWavesLight` – Light theme, featuring a purple color palette and a background of rippling ribbons;
+- `parkWavesDark` – Dark theme, featuring a purple color palette and a background of rippling ribbons;
+- `parkWavesNone` – Dark theme, featuring a black color palette and a sidebar layout;
+- `parkWavesSider` – Dark theme, featuring a purple color palette, a background of rippling ribbons, and a sidebar layout;
+- `blueSkyDark` – Dark theme, featuring a blue color palette and a background of clouds in the sky;
+- `blueSkyLight` – Light theme, featuring a blue color palette and a background of clouds in the sky;
+- `redWavesLight` – Light theme, featuring a red color palette and a background of snowflake-like light waves;
 
 ## Related Links
 

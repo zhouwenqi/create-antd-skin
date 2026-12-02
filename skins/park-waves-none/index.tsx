@@ -14,6 +14,8 @@ const ImageBackground=()=>{
 const skin:ThemeSkin = {
     "name":"parkWavesNone",    
     "skinType":"system",
+    "author":"adminui.dev",
+    "description":"Minimalist sidebar style",
     "layoutConfig":{
         "theme":"light",
         "layoutType":"leftMenu",

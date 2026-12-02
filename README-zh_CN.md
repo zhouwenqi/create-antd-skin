@@ -14,10 +14,11 @@ npx create-antd-skin@latest parkWavesDark
 ### 系统皮肤列表
 - `parkWavesLight` 特点 - 明亮主题，整体色彩是紫色、彩带波纹背景；
 - `parkWavesDark` 特点 - 暗色主题，整体色彩是紫色、彩带波纹背景；
-- `parkWavesNone` 特点 - 暗色主题，整体色彩是黑色，仿shadcnui的sidebar布局；
-- `parkWavesSider` 特点 - 暗色主题，整体色彩是紫色、彩带波纹背景，仿shadcnui的sidebar布局；
+- `parkWavesNone` 特点 - 暗色主题，整体色彩是黑色，sidebar布局；
+- `parkWavesSider` 特点 - 暗色主题，整体色彩是紫色、彩带波纹背景，sidebar布局；
 - `blueSkyDark` 特点 - 暗色主题，整体色彩是蓝色、天空云层背景；
 - `blueSkyLight` 特点 - 明亮主题，整体色彩是蓝色、天空云层背景；
+- `redWavesLight` 特点 - 明亮主题，整体色彩是红色、雪花光波背景；
 
 
 ## 相关链接

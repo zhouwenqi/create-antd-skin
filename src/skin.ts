@@ -151,8 +151,18 @@ function toCamelCase(str: string) {
   .replace(/^\w/, s => s.toUpperCase());
 }
 
+// function toPascalCase(str: string) {
+//   return str
+//     .replace(/-([a-z])/g, (_, g1) => g1.toUpperCase())
+//     .replace(/^[a-z]/, s => s.toUpperCase());
+// }
+
+
 function toKebabCase(str: string) {
-    return str.replace(/([A-Z])/g, '-$1').toLowerCase();
+  return str
+    .replace(/([A-Z])/g, '-$1')
+    .toLowerCase()
+    .replace(/^-/, ''); // 去掉开头可能多出的横线
 }
 
 async function installSkin(skinName?: string) {

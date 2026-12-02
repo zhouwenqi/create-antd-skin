@@ -27,6 +27,8 @@ const ImageBackground=()=>{
 const skin:ThemeSkin = {
     "name":"parkWavesLight",    
     "skinType":"system",
+    "author":"adminui.dev",
+    "description":"A bright theme skin featuring purple water ripples",
     "layoutConfig":{
         "theme":"light",
         "primaryColor":"#4a3a88",

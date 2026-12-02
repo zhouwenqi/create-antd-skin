@@ -9,7 +9,7 @@ const program = new Command();
 program
   .name('create-antd-skin')
   .description("Add a system skin to your project for @adminui-dev/admin-layout")
-  .version("1.2.5")
+  .version("1.2.6")
   .argument("[skin-name]", "Skin name")
   .option("--list","Get a list of skin names")
   .action(async (skinName?: string) => {

@@ -25,8 +25,10 @@ const ImageBackground=()=>{
     )
 }
 const skin:ThemeSkin = {
-    "name":"parkWavesDark",    
+    "name":"ParkWavesDark",    
     "skinType":"system",
+    "author":"adminui.dev",
+    "description":"Dark-themed skin with purple water ripples",
     "layoutConfig":{
         "theme":"dark",
         "primaryColor":"#6e53da",
