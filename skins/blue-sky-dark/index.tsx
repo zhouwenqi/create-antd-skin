@@ -29,7 +29,6 @@ const skin:ThemeSkin = {
     "skinType":"system",
     "author":"adminui.dev",
     "description":"Dark-themed skin with a blue sky",
-    "backgroundColor":"#090a0b",
     "layoutConfig":{
         "theme":"dark",
         "primaryColor":"#32a7da",   
