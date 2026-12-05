@@ -23,7 +23,7 @@ npx create-antd-skin@latest parkWavesDark
 - `pinkBlossomLight`  - 明亮主题，粉色花朵简约风格；
 - `pinkRomance`  - 明亮主题，粉色浪费玻璃质量效果；
 - `springVitality`  - 明亮主题，绿色春天主题；
-- `greenWoodsLight` - 明亮主题，复古棕色玻璃质量效果；
+- `vintageBrown` - 明亮主题，复古棕色玻璃质量效果；
 
 ## 相关链接
 

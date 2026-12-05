@@ -23,7 +23,7 @@ npx create-antd-skin@latest parkWavesDark
 - `pinkBlossomLight`  - Light theme, minimalist style with pink blossoms;
 - `pinkRomance`  - Light theme, featuring a pink, romantic, glass-like aesthetic;
 - `springVitality`  - Light theme, inspired by the vibrancy of spring;
-- `greenWoodsLight` - Light theme, featuring a vintage, brown-toned, glass-like aesthetic;
+- `vintageBrown` - Light theme, featuring a vintage, brown-toned, glass-like aesthetic;
 
 ## Related Links
 
