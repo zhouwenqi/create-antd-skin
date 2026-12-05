@@ -20,7 +20,10 @@ npx create-antd-skin@latest parkWavesDark
 - `blueSkyLight`  - 明亮主题，整体色彩是蓝色、天空云层背景；
 - `redWavesLight`  - 明亮主题，整体色彩是红色、雪花光波背景；
 - `greenWoodsLight` - 明亮主题，整体色彩是深绿色、有月光和雄鹿；
-
+- `pinkBlossomLight`  - 明亮主题，粉色花朵简约风格；
+- `pinkRomance`  - 明亮主题，粉色浪费玻璃质量效果；
+- `springVitality`  - 明亮主题，绿色春天主题；
+- `greenWoodsLight` - 明亮主题，复古棕色玻璃质量效果；
 
 ## 相关链接
 

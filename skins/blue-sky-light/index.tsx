@@ -27,8 +27,9 @@ const ImageBackground=()=>{
 const skin:ThemeSkin = {
     "name":"blueSkyLight",    
     "skinType":"system",
-    "author":"adminui.dev",
+    "author":"zhouwenqi",
     "description":"Bright blue sky themed skin",
+    "publishDate":"2026/8/20 15:39",
     "layoutConfig":{
         "theme":"light",
         "primaryColor":"#4dbae9",     

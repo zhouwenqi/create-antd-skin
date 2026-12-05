@@ -27,8 +27,9 @@ const ImageBackground=()=>{
 const skin:ThemeSkin = {
     "name":"ParkWavesDark",    
     "skinType":"system",
-    "author":"adminui.dev",
+    "author":"zhouwenqi",
     "description":"Dark-themed skin with purple water ripples",
+    "publishDate":"2026/10/2 12:18",
     "layoutConfig":{
         "theme":"dark",
         "primaryColor":"#6e53da",

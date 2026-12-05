@@ -27,6 +27,7 @@ const skin:ThemeSkin = {
     "label":"RedWavesLight",
     "author":"adminui.dev",
     "description":"Minimalist red light wave effect",
+    "publishDate":"2026/12/2 17:22",
     "skinType":"system",
     "layoutConfig":{
         "theme":"light",

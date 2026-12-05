@@ -27,8 +27,9 @@ const ImageBackground=()=>{
 const skin:ThemeSkin = {
     "name":"blueSkyDark",    
     "skinType":"system",
-    "author":"adminui.dev",
+    "author":"zhouwenqi",
     "description":"Dark-themed skin with a blue sky",
+    "publishDate":"22026/8/21 21:28",
     "layoutConfig":{
         "theme":"dark",
         "primaryColor":"#32a7da",   

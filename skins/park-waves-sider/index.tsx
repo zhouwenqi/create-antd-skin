@@ -27,8 +27,9 @@ const ImageBackground=()=>{
 const skin:ThemeSkin = {
     "name":"parkWavesSider",    
     "skinType":"system",
-    "author":"adminui.dev",
+    "author":"zhouwenqi",
     "description":"Sidebar style with a purple rippling-water background",
+    "publishDate":"2026/8/22 19:34",
     "layoutConfig":{
         "theme":"light",
         "layoutType":"leftMenu",

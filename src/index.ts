@@ -12,7 +12,7 @@ program
   .version("1.2.6")
   .argument("[skin-name]", "Skin name")
   .option("--list","Get a list of skin names")
-  .action(async (skinName?: string) => {
+  .action(async (skinName?: string) => {    
     await installSkin(skinName);
     await updateLayouts(process.cwd());
     

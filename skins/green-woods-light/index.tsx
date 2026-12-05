@@ -22,8 +22,9 @@ const ImageBackground=()=>{
 const skin:ThemeSkin = {
     "name":"greenWoodsLight",  
     "label":"GreenWoodsLight",
-    "author":"adminui.dev",
+    "author":"zhouwenqi",
     "description":"Deep green forest distant skin with stag and moonlight",
+    "publishDate":"2026/12/1 14:26",
     "skinType":"system",
     "layoutConfig":{
         "theme":"light",

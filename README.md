@@ -20,6 +20,10 @@ npx create-antd-skin@latest parkWavesDark
 - `blueSkyLight` - Light theme, featuring a blue color palette and a background of clouds in the sky;
 - `redWavesLight` - Light theme, featuring a red color palette and a background of snowflake-patterned light waves;
 - `greenWoodsLight` - Light theme, featuring a deep green color palette, with moonlight and a stag;
+- `pinkBlossomLight`  - Light theme, minimalist style with pink blossoms;
+- `pinkRomance`  - Light theme, featuring a pink, romantic, glass-like aesthetic;
+- `springVitality`  - Light theme, inspired by the vibrancy of spring;
+- `greenWoodsLight` - Light theme, featuring a vintage, brown-toned, glass-like aesthetic;
 
 ## Related Links
 
