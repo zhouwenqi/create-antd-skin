@@ -18,9 +18,9 @@ const ImageBackground=()=>{
     const leftStyle = xs ? {"height":"100%"} : {"width:":"260px"}    
     return (
        <div style={skinBgStyles}>
-            <LazyImage style={{...leftStyle,...imgStyles,top:"0px"}} src="/images/skins/blue-sky/bg-top-left-dark.webp" alt="bg-top-left.webp" />
-            <LazyImage style={{...imgStyles,top:"0px",right:"0px"}} src="/images/skins/blue-sky/bg-top-right-dark.webp" alt="bg-bottom-right.webp" />
-            <LazyImage style={{...imgStyles,bottom:"0px",left:"0px"}} src="/images/skins/blue-sky/bg-bottom-left.webp" alt="bg-bottom-left.webp" />
+            <LazyImage style={{...leftStyle,...imgStyles,top:"0px"}} src="/images/skins/blue-sky-dark/bg-top-left-dark.webp" alt="bg-top-left-dark.webp" />
+            <LazyImage style={{...imgStyles,top:"0px",right:"0px"}} src="/images/skins/blue-sky-dark/bg-top-right-dark.webp" alt="bg-top-right-dark.webp" />
+            <LazyImage style={{...imgStyles,bottom:"0px",left:"0px"}} src="/images/skins/blue-sky-dark/bg-bottom-left.webp" alt="bg-bottom-left.webp" />
         </div>
     )
 }
