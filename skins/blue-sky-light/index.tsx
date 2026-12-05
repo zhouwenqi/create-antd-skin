@@ -46,8 +46,8 @@ const skin:ThemeSkin = {
         "colorBgBase": "#f4fafd",
         "colorTextBase": "#010d13"
     },     
-    "logo":"/images/skins/blue-sky/app-logo-light.webp",
-    "icon":"/images/skins/blue-sky/skin-icon-light.webp",
+    "logo":"/images/skins/blue-sky-light/app-logo-light.webp",
+    "icon":"/images/skins/blue-sky-light/skin-icon-light.webp",
     "backgroundContent":<ImageBackground  />
 }
 export default skin

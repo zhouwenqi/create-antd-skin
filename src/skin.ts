@@ -148,7 +148,7 @@ export default [${exports}]
 
 function toCamelCase(str: string) {
   return str.replace(/-([a-z])/g, (_, group1) => group1.toUpperCase())
-  .replace(/^\w/, s => s.toUpperCase());
+  .replace(/^\w/, s => s.toLowerCase());
 }
 
 // function toPascalCase(str: string) {
@@ -159,7 +159,8 @@ function toCamelCase(str: string) {
 
 
 function toKebabCase(str: string) {
-    return str.replace(/([A-Z])/g, '-$1').toLowerCase();
+    const lowerFirst = str.charAt(0).toLowerCase() + str.slice(1);
+    return lowerFirst.replace(/([A-Z])/g, '-$1').toLowerCase();
 }
 
 async function installSkin(skinName?: string) {

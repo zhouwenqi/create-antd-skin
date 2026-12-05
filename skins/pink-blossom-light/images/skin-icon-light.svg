@@ -9,7 +9,7 @@
       <stop offset="1" stop-color="#d65d8d"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="62" height="62" fill="url(#icon-bg)" />
+  <rect x="0" y="0" width="64" height="64" fill="url(#icon-bg)" />
   <g fill="url(#petal)">
     <ellipse cx="32" cy="21" rx="6.5" ry="10"/>
     <ellipse cx="32" cy="21" rx="6.5" ry="10" transform="rotate(72 32 32)"/>
