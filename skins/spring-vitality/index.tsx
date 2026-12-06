@@ -47,7 +47,7 @@ const skin: ThemeSkin = {
   author: "Gemini",
   description: "Vibrant spring meadow, sunbeams, and botanical foliage theme",
   publishDate:"2026/12/6 01:43",
-  skinType: "custom",
+  skinType: "system",
   layoutConfig: {
     theme: "light",
     primaryColor: "#1f8a4c",

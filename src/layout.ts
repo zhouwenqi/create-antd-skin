@@ -72,7 +72,7 @@ async function patchLayoutFile(filePath: string) {
         t.jsxAttribute(
           t.jsxIdentifier("themeSkins"),
           t.jsxExpressionContainer(
-            t.identifier("wardenSkin")
+            t.identifier("wardenSkins")
           )
         )
       );
@@ -86,7 +86,7 @@ async function patchLayoutFile(filePath: string) {
       t.importDeclaration(
         [
           t.importDefaultSpecifier(
-            t.identifier("wardenSkin")
+            t.identifier("wardenSkins")
           ),
         ],
         t.stringLiteral(WARDEN_SKIN_PKG)
