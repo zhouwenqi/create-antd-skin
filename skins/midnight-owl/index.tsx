@@ -50,7 +50,7 @@ const skin: ThemeSkin = {
   description:
     "Starry midnight sky, glowing harvest-amber moon, horned owl & bare winter branches dark theme",
   publishDate: "2026/12/7 16:02",
-  skinType: "dark",
+  skinType: "system",
   layoutConfig: {
     theme: "dark",
     primaryColor: "#bf4b12",
