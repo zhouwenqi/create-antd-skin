@@ -61,7 +61,6 @@ const skin: ThemeSkin = {
     headerBlur: true,
     largeBrand: true,
     containerBlur: true,
-    hideTitle: true,
     menuItemSelectColor: "primary",
   },
   antdToken: {

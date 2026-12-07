@@ -49,7 +49,7 @@ const skin: ThemeSkin = {
   publishDate: "2026/12/7 15:02",
   skinType: "system",
   layoutConfig: {
-    theme: "dark",
+    theme: "light",
     primaryColor: "#6b4c8c",
     colorLink: "#7e5ca3",
     noneHeader: false,
@@ -58,7 +58,6 @@ const skin: ThemeSkin = {
     headerBlur: true,
     largeBrand: true,
     containerBlur: true,
-    hideTitle: true,
     menuItemSelectColor: "primary",
   },
   antdToken: {
