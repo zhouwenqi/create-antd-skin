@@ -25,7 +25,8 @@ const ImageBackground=()=>{
     )
 }
 const skin:ThemeSkin = {
-    "name":"blueSkyDark",    
+    "name":"blueSkyDark",   
+    "label":"BlueSkyDark",  
     "skinType":"system",
     "author":"zhouwenqi",
     "description":"Dark-themed skin with a blue sky",

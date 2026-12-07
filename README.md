@@ -27,6 +27,8 @@ npx create-antd-skin@latest parkWavesDark
 - `coolSummer`  - Light theme, Refreshing sky-blue lagoon ripples, sailboat, sea coral & ice-crystal theme;
 - `autumnMaple`  - Light theme, Crisp autumn maple leaves, golden ginkgo, wheat & acorns theme;
 - `winterFrost`  - Light theme, Crisp arctic snowflakes, alpine snow-capped peaks & frosted pine theme;
+- `crimsonOrbit`  - Dark theme, Deep-space obsidian void, colossal rising crimson Mars horizon, falling meteor streaks & rocky ridge explorer dark theme;
+- `midnightOwl`  - Light theme, Starry midnight sky, glowing harvest-amber moon, horned owl & bare winter branches dark theme;
 
 ## Related Links
 

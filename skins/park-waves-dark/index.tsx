@@ -25,7 +25,8 @@ const ImageBackground=()=>{
     )
 }
 const skin:ThemeSkin = {
-    "name":"ParkWavesDark",    
+    "name":"ParkWavesDark", 
+    "label":"ParkWavesDark",   
     "skinType":"system",
     "author":"zhouwenqi",
     "description":"Dark-themed skin with purple water ripples",

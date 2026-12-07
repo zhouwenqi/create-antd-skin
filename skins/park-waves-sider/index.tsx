@@ -25,7 +25,8 @@ const ImageBackground=()=>{
     )
 }
 const skin:ThemeSkin = {
-    "name":"parkWavesSider",    
+    "name":"parkWavesSider",  
+    "label":"ParkWavesSider",   
     "skinType":"system",
     "author":"zhouwenqi",
     "description":"Sidebar style with a purple rippling-water background",

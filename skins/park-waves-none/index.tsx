@@ -12,7 +12,8 @@ const ImageBackground=()=>{
     )
 }
 const skin:ThemeSkin = {
-    "name":"parkWavesNone",    
+    "name":"parkWavesNone",  
+    "label":"ParkWavesNone",   
     "skinType":"system",
     "author":"zhouwenqi",
     "description":"Minimalist sidebar style",
